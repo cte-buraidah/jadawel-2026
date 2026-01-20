@@ -1,174 +1,63 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>جداول مدربي قسم الدراسات العامة</title>
-<style>
-:root {
-  --brand:#3a506b;        
-  --brand-700:#1c2541;    
-  --bg:#d7ecf8;           
-  --panel:#ffffff;
-  --text:#ffffff;          
-  --muted:#4b6043;
-  --chip:#e3efe7;
-  --border:#cdddcf;
-}
-*{box-sizing:border-box}
-body{margin:0;background:linear-gradient(180deg,var(--bg),#c0e0f2);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans";color:var(--text);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
-.container{width:min(1100px,100%);background:rgba(15,23,42,.6);backdrop-filter:blur(8px);border:1px solid var(--border);border-radius:20px;padding:20px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-header{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;border-bottom:1px solid var(--border);padding-bottom:12px;margin-bottom:14px}
-.brand{display:flex;align-items:center;gap:15px}
-.brand img{width:80px;height:auto;border-radius:12px;box-shadow:0 0 6px rgba(0,0,0,.3)}
-.brand h1{margin:0;font-size:clamp(20px,3.5vw,26px);color:#ffffff}
-.subtext{color:#d9ffd9;padding:6px 10px;font-size:15px;font-weight:600}
-input[type=search]{width:100%;max-width:380px;background:rgba(255,255,255,.3);border:1px solid var(--border);color:#ffffff;padding:10px 12px;border-radius:12px;outline:none}
-.layout{display:grid;grid-template-columns:360px 1fr;gap:14px}
-@media (max-width:980px){.layout{grid-template-columns:1fr}}
-.panel{background:rgba(255,255,255,.1);border:1px solid var(--border);border-radius:16px;padding:12px;min-height:200px}
-.panel h2{margin:0 0 10px 0;font-size:18px;color:#ffffff}
-.list{display:flex;flex-direction:column;gap:8px;max-height:65vh;overflow:auto;padding-right:4px}
-.trainer{
-  background:linear-gradient(180deg,var(--brand),var(--brand-700));
-  border:1px solid var(--brand-700);
-  padding:10px 12px;border-radius:12px;cursor:pointer;
-  display:flex;align-items:center;justify-content:space-between;gap:8px;
-  transition:.15s;color:#ffffff;
-}
-.trainer:hover{transform:translateY(-1px);border-color:#ffffff;box-shadow:0 0 0 2px rgba(255,255,255,.3)}
-.dot{width:8px;height:8px;border-radius:50%;background:#ffffff;margin-left:8px}
-.viewer{height:70vh;border:1px solid var(--border);border-radius:12px;overflow:hidden;background:#eaf6ff;display:flex;flex-direction:column}
-.btn{background:var(--brand);border:1px solid var(--brand-700);color:#ffffff;padding:10px 12px;border-radius:12px;cursor:pointer;font-weight:700;text-decoration:none;display:inline-block;margin:8px 0}
-.msg{color:#ffd700;margin-top:6px;font-size:13px}
-</style>
+  <meta charset="UTF-8">
+  <title>جداول المدربين</title>
+  <style>
+    body {
+      font-family: Arial;
+      direction: rtl;
+      text-align: center;
+      background: #f5f5f5;
+    }
+    h1 {
+      color: #006400;
+    }
+    a {
+      display: block;
+      margin: 8px auto;
+      padding: 12px;
+      width: 90%;
+      max-width: 400px;
+      background: white;
+      border-radius: 6px;
+      text-decoration: none;
+      color: #000;
+      font-size: 17px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    a:hover {
+      background: #e8f5e9;
+    }
+  </style>
 </head>
 <body>
-<div class="container">
-  <header>
-    <div class="brand">
-      <img src="photo_٢٠٢٥-١٠-١٣_١٨-٣٢-١٤.jpg" alt="شعار الكلية" onerror="this.style.display='none'">
-      <div>
-        <h1>جداول مدربي قسم الدراسات العامة</h1>
-        <div class="subtext">الكلية التقنية لعلوم البيئة ببريدة</div>
-      </div>
-    </div>
-    <input id="search" type="search" placeholder="ابحث باسم المدرّب…">
-  </header>
 
-  <div class="layout">
-    <section class="panel">
-      <h2>قائمة المدرّبين</h2>
-      <div id="list" class="list"></div>
-    </section>
+<h1>📅 جداول المدربين</h1>
 
-    <section class="panel">
-      <h2 id="viewerTitle">اختر اسم المدرّب</h2>
-      <a id="openNew" class="btn" target="_blank" rel="noopener">فتح الملف مباشرة ↗</a>
-      <div class="viewer">
-        <object id="pdfObj" data="" type="application/pdf" style="flex:1;border:0"></object>
-      </div>
-      <div id="hint" class="msg" style="display:none">لو لم يظهر هنا، اضغط "فتح الملف مباشرة". بعض المتصفحات (خصوصًا iPhone) تمنع عرض PDF داخل الصفحة.</div>
-    </section>
-  </div>
-</div>
+<a href="page-01.pdf">يوسف العليان</a>
+<a href="page-02.pdf">عبدالسلام العليان</a>
+<a href="page-03.pdf">فهد المطوع</a>
+<a href="page-04.pdf">علي اليحي</a>
+<a href="page-05.pdf">ضيف الله المطيري</a>
+<a href="page-06.pdf">تركي ضبعان الحربي</a>
+<a href="page-07.pdf">منصور القريعان</a>
+<a href="page-08.pdf">منصور الغيداني</a>
+<a href="page-09.pdf">فهد الحميد</a>
+<a href="page-10.pdf">منصور الحربي</a>
+<a href="page-11.pdf">نايف المعارك</a>
+<a href="page-12.pdf">طارق الحربي</a>
+<a href="page-13.pdf">عبدالله القباع</a>
+<a href="page-14.pdf">ثامر الحربي</a>
+<a href="page-15.pdf">بدر الرشيدي</a>
+<a href="page-16.pdf">عبدالرحمن العمير</a>
+<a href="page-17.pdf">معاذ السلمي</a>
+<a href="page-18.pdf">ناصر الصعنوني</a>
+<a href="page-19.pdf">سلطان العتيبي</a>
+<a href="page-20.pdf">عبدالكريم السيف</a>
+<a href="page-21.pdf">سلطان الزويد</a>
+<a href="page-22.pdf">عبدالرحيم البقمي</a>
+<a href="page-23.pdf">حاتم القاسم</a>
 
-<script>
-(function(){
-  const listEl = document.getElementById('list');
-  const searchEl = document.getElementById('search');
-  const pdfObj = document.getElementById('pdfObj');
-  const openNew = document.getElementById('openNew');
-  const viewerTitle = document.getElementById('viewerTitle');
-  const hint = document.getElementById('hint');
-
-  const trainers = [
-    { n: 1,  name: "يوسف صالح محمد العليان" },
-    { n: 2,  name: "عبدالسلام عبدالله محمد العليان" },
-    { n: 4,  name: "فهد عبدالله محمد المطوع" },
-    { n: 5,  name: "علي عبدالله صالح اليحيى" },
-    { n: 6,  name: "ضيف الله داخل هملان المطيري" },
-    { n: 7,  name: "تركي ضبعان عبيد الحربي" },
-    { n: 8,  name: "منصور محمد صالح القريعان" },
-    { n: 9,  name: "منصور عبدالرحمن مرزوق الغيداني الحربي" },
-    { n:10,  name: "فهد محمد ابراهيم الراشد الحميد" },
-    { n:11,  name: "منصور مغيران مساعد الحربي" },
-    { n:12,  name: "نايف ابراهيم محمد المعارك" },
-    { n:13,  name: "طارق عبيد براهيم الفريدي الحربي" },
-    { n:14,  name: "عبدالله محمد عبدالله القباع" },
-    { n:15,  name: "ثامر جزاء طلحب العوفي الحربي" },
-    { n:16,  name: "بدر شامخ فلاح المهيمزي الرشيدي" },
-    { n:17,  name: "عبدالرحمن صالح محمد العمير" },
-    { n:18,  name: "معاذ فهد عبدالله السلمي" },
-    { n:19,  name: "ناصر عبدالرحمن ابراهيم الصعنوني" },
-    { n:20,  name: "سلطان فهد ماطر العتيبي" },
-    { n:21,  name: "سلطان فهد ماطر العتيبي" },
-    { n:22,  name: "عبدالكريم محمد عبدالعزيز السيف" },
-    { n:23,  name: "سلطان عبدالعزيز عبدالله الزويد" },
-    { n:24,  name: "عبدالرحيم منصور عبدالعزيز الهقاص البقمي" },
-    { n:25,  name: "حاتم صالح محمد القاسم" }
-  ];
-
-  function isIOS(){ return /iPad|iPhone|iPod/.test(navigator.userAgent); }
-
-  async function resolvePdfUrl(num){
-    const pad2 = String(num).padStart(2,'0');
-    const candidates = [
-      `page-${pad2}.pdf`,
-      `page-${num}.pdf`,
-      `page-${pad2}.PDF`,
-      `page-${num}.PDF`
-    ];
-    for(const url of candidates){
-      try{
-        const res = await fetch(url, { method:'HEAD', cache:'no-store' });
-        if(res.ok) return url;
-      }catch(_){}
-    }
-    return candidates[0];
-  }
-
-  function render(list){
-    listEl.innerHTML='';
-    list.forEach(it=>{
-      const el=document.createElement('div');
-      el.className='trainer';
-      el.innerHTML=`<div style="display:flex;align-items:center;gap:8px">
-        <span class="dot"></span><div style="font-weight:700">${it.name}</div>
-      </div><div style="opacity:.6">›</div>`;
-      el.onclick=()=>select(it);
-      listEl.appendChild(el);
-    });
-  }
-
-  async function select(it){
-    viewerTitle.textContent='📄 '+it.name;
-    const url=await resolvePdfUrl(it.n);
-    pdfObj.data=url;
-    openNew.href=url;
-    hint.style.display=isIOS()?'block':'none';
-  }
-
-  function filter(q){
-    q=(q||'').trim();
-    if(!q) return trainers;
-    try{
-      const rx=new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'i');
-      return trainers.filter(t=> rx.test(t.name));
-    }catch(_){ return trainers; }
-  }
-
-  try{
-    render(trainers);
-    searchEl.oninput=()=>render(filter(searchEl.value));
-  }catch(e){
-    console.error('Init error:', e);
-    document.getElementById('list').innerHTML =
-      '<div class="msg">حدث خطأ بسيط في عرض القائمة. حدّث الصفحة أو راجع آخر تعديل.</div>';
-  }
-})();
-</script>
 </body>
 </html>
-
-
